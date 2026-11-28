@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerMatch AI — Find Your Direction</title>
+    <meta name="description" content="Upload your resume to see your skills, matching career paths, a learning roadmap and jobs that fit.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111113'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23b7a4dc'/%3E%3C/svg%3E">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="page-background"></div>
+
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            career<span>match.</span>
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#careers">Explore</a>
+            <a href="#applications">Applications</a>
+        </nav>
+
+        <a href="#upload" class="nav-button">
+            Get started ↗
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- 01: HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="hero-text">
+
+                    <span class="eyebrow">
+                        A BETTER WAY TO FIND YOUR FUTURE
+                    </span>
+
+                    <h1>
+                        Your skills.<br>
+                        Your direction.
+                        <span>Your future.</span>
+                    </h1>
+
+                    <p>
+                        Discover opportunities that match your abilities.
+                        Understand your strengths, identify skill gaps
+                        and take the next step in your career.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#upload" class="primary-button">
+                            Analyse your resume ↗
+                        </a>
+
+                        <a href="#features" class="text-button">
+                            Discover more ↓
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>CAREER DISCOVERY PLATFORM</span>
+                <span>01 — 07</span>
+            </div>
+
+        </section>
+
+
+        <!-- 02: INTRODUCTION -->
+        <section class="intro section">
+
+            <div class="intro-label">
+                <span>02</span>
+                <span>INTRODUCTION</span>
+            </div>
+
+            <div class="intro-content">
+
+                <h2>
+                    Finding the right career shouldn't be complicated.
+                </h2>
+
+                <p>
+                    CareerMatch AI helps students understand where their
+                    skills can take them. From resume analysis to job
+                    recommendations, everything starts with understanding
+                    your potential.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- 03: FEATURES -->
+        <section class="features section" id="features">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-number">03 / WHAT WE DO</span>
+
+                    <h2>
+                        Everything you need.<br>
+                        Nothing you don't.
+                    </h2>
+                </div>
+
+                <p>
+                    A simpler approach to discovering opportunities
+                    and building your career.
+                </p>
+
+            </div>
+
+            <div class="feature-grid">
+
+                <article class="feature-card">
+
+                    <span class="feature-number">01</span>
+
+                    <div class="feature-icon">↑</div>
+
+                    <h3>Resume analysis</h3>
+
+                    <p>
+                        Understand your existing skills and identify
+                        your professional strengths.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <span class="feature-number">02</span>
+
+                    <div class="feature-icon">◎</div>
+
+                    <h3>Job matching</h3>
+
+                    <p>
+                        Discover opportunities that align with
+                        your qualifications and abilities.
+                    </p>
+
+                </article>
+
+
+                <article class="feature-card">
+
+                    <span class="feature-number">03</span>
+
+                    <div class="feature-icon">↗</div>
+
+                    <h3>Career guidance</h3>
+
+                    <p>
+                        Identify missing skills and understand
+                        what you need to learn next.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- 04: RESUME UPLOAD -->
+        <section class="upload-section section" id="upload">
+
+            <div class="upload-content">
+
+                <span class="section-number">04 / GET STARTED</span>
+
+                <h2>
+                    Start with<br>
+                    what you have.
+                </h2>
+
+                <p>
+                    Your resume tells a story about your skills.
+                    Let's discover where it can take you.
+                </p>
+
+            </div>
+
+
+            <div class="upload-box">
+
+                <div class="upload-top">
+                    <span>RESUME ANALYSER</span>
+                    <span>01 / 01</span>
+                </div>
+
+                <div class="upload-symbol">↑</div>
+
+                <h3>Upload your resume</h3>
+
+                <p>PDF or DOCX format · Maximum 5 MB</p>
+
+                <input
+                    type="file"
+                    id="resumeInput"
+                    class="visually-hidden"
+                    accept=".pdf,.docx"
+                >
+
+                <label for="resumeInput" class="upload-button">
+                    Choose a file
+                </label>
+
+                <p class="upload-hint">or drag and drop it here</p>
+
+                <p id="fileName" aria-live="polite">
+                    No file selected
+                </p>
+
+                <button
+                    type="button"
+                    id="analyseButton"
+                    disabled
+                >
+                    Analyse resume →
+                </button>
+
+                <p id="upload-status" role="status" aria-live="polite"></p>
+
+                <div class="history-lookup-box">
+                    <label for="savedResumeSelect">Your saved resumes:</label>
+                    <div class="history-lookup-row">
+                        <select id="savedResumeSelect" class="status-select">
+                            <option value="">Select a saved resume...</option>
+                        </select>
+                        <button type="button" id="loadResumeByIdBtn" class="select-career-btn">
+                            Load resume
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 05: RESUME ANALYSIS -->
+        <section
+            id="analysis-results"
+            class="analysis-results section"
+            hidden
+        >
+
+            <span class="section-number">
+                05 / YOUR PROFILE
+            </span>
+
+            <div class="results-header-row">
+                <div>
+                    <h2>Resume Analysis Results</h2>
+                    <p>
+                        Here are the professional skills identified in your resume.
+                    </p>
+                </div>
+                <div id="active-resume-meta" class="active-resume-meta"></div>
+            </div>
+
+            <div id="skills-container" class="skills-container"></div>
+
+
+            <!-- CAREER GUIDANCE -->
+            <div id="career-guidance-section" class="career-guidance">
+
+                <h3>Recommended Career Paths</h3>
+
+                <p>
+                    Career directions ranked by compatibility with the skills found in your resume.
+                </p>
+
+                <div id="career-guidance-container" class="career-guidance-grid"></div>
+
+            </div>
+
+
+            <!-- SKILL IMPROVEMENT -->
+            <div id="skill-improvement-section" class="skill-improvement">
+
+                <div class="skill-improvement-header">
+                    <div>
+                        <h3>Skill Improvement Roadmap</h3>
+                        <p>
+                            Missing skills, leveled learning steps, resources, and your completion checklist.
+                        </p>
+                    </div>
+
+                    <div class="career-selector-wrap">
+                        <label for="roadmap-career-select">Target Career:</label>
+                        <select id="roadmap-career-select" class="status-select"></select>
+                    </div>
+                </div>
+
+                <div id="skill-improvement-content"></div>
+
+            </div>
+
+
+            <!-- RECOMMENDED JOBS -->
+            <div class="job-matches">
+
+                <h3>Recommended Jobs</h3>
+
+                <p>
+                    Jobs ranked by how closely your skills match their requirements.
+                </p>
+
+                <!-- JOB FILTERS -->
+                <div class="job-filters">
+
+                    <input
+                        type="text"
+                        id="job-search"
+                        placeholder="Search jobs or companies..."
+                    >
+
+                    <select id="job-filter">
+                        <option value="all">All Jobs</option>
+                        <option value="applied">Applied</option>
+                        <option value="not-applied">Not Applied</option>
+                    </select>
+
+                    <select id="job-sort">
+                        <option value="highest">Highest Match</option>
+                        <option value="lowest">Lowest Match</option>
+                    </select>
+
+                </div>
+
+                <div id="jobs-container"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 06: CAREER CATEGORIES -->
+        <section class="careers section" id="careers">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-number">06 / EXPLORE</span>
+
+                    <h2>Where could you go?</h2>
+                </div>
+
+                <p>
+                    Explore different career paths and find
+                    the direction that interests you.
+                </p>
+
+            </div>
+
+
+            <div class="career-list">
+
+                <a href="#upload" class="career-item">
+                    <span>01</span>
+                    <h3>Technology</h3>
+                    <span class="career-arrow">↗</span>
+                </a>
+
+                <a href="#upload" class="career-item">
+                    <span>02</span>
+                    <h3>Data Science</h3>
+                    <span class="career-arrow">↗</span>
+                </a>
+
+                <a href="#upload" class="career-item">
+                    <span>03</span>
+                    <h3>Design</h3>
+                    <span class="career-arrow">↗</span>
+                </a>
+
+                <a href="#upload" class="career-item">
+                    <span>04</span>
+                    <h3>Business</h3>
+                    <span class="career-arrow">↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- 07: MY APPLICATIONS -->
+        <section class="applications-section section" id="applications">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-number">07 / APPLICATION TRACKER</span>
+
+                    <h2>My Applications</h2>
+                </div>
+
+                <p>
+                    Keep track of the opportunities you've marked as applied.
+                </p>
+
+            </div>
+
+            <div id="applications-container">
+
+                <p class="empty-applications">
+                    You haven't applied to any jobs yet.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            career<span>match.</span>
+        </a>
+
+        <p>
+            Find your direction. Build your future.
+        </p>
+
+        <span>
+            © 2026 CAREERMATCH AI
+        </span>
+
+    </footer>
+
+</body>
+</html>

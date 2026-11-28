@@ -1,0 +1,5 @@
+node_modules/
+uploads/
+resume-history.json
+resume-history.json.tmp
+.env
